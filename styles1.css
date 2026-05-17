@@ -1,0 +1,229 @@
+
+.nav-links {
+  display: flex;
+  gap: 40px;         
+  list-style: none;  
+  margin: 0;
+  padding: 0;
+}
+
+
+.logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  color:rgba(48, 203, 194, 1);
+ 
+}
+header nav.container {
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;        
+  gap: 40px;                  
+  padding: 20px 0;
+}
+
+.nav-links a.active {
+  color: rgba(78, 111, 174, 1) 
+  !important;
+ 
+}
+
+
+
+
+.nav-links li a {
+  font-family: 'FiraGO', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color:rgba(141, 129, 255, 1);
+  text-decoration: none;         
+  transition: 0.3s;
+
+}
+
+
+
+
+.date-box {
+  margin-top: 20px;
+  font-family: 'FiraGO', sans-serif;
+  color: rgba(141, 129, 255, 1);
+;
+  font-weight: bold;
+}
+
+.date-box {
+  display: flex;
+  align-items: center; 
+  gap: 15px;           
+  margin-top: 30px;
+}
+
+.day-square {
+  background-color: rgba(80, 18, 213, 1);
+  color: white;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+#active {
+	color: #4E6FAE ;
+}
+
+
+.day {
+  width: 50px;
+  height: 50px;
+  background-color: rgba(80, 18, 213, 1);
+  color: rgba(132, 255, 129, 1);
+  
+
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+
+ 
+  margin: 0; 
+  padding: 0;
+  line-height: 1; 
+
+  
+  font-family: 'Helvetica', sans-serif;
+  font-size: 24px;
+  font-weight: 400; 
+  text-align: center;
+}
+
+
+.month {
+width: 119px;
+height: 34px;
+font-family: "BPG Nino Mkhedruli", sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+color: rgba(141, 129, 255, 1);
+}
+
+
+
+.main-header {
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+}
+
+.vertical-divider {
+  width: 2px;
+  height: 48px; 
+  background-color: rgba(80, 18, 213, 1);
+  margin: 0 10px;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+}
+.post-image {
+  width: 447;
+height: 280;
+angle: 0 deg;
+opacity: 1;
+   
+  
+}
+h2{
+font-size: 20px; 
+font-weight: 700; 
+margin-Left: 8px;
+font-family: "BPG LE Studio 02 Caps", sans-serif;
+color: rgba(78, 111, 174, 1);
+
+
+}
+
+.content {
+	margin-top: 13px;
+	margin-left: 8px;
+}
+.1 {
+
+float: Left;
+width: 447px;
+ height: 280px; 
+ margin-right: 40px;
+}
+.post-text {
+
+font-size: 16px; 
+font-weight: 400;
+font-family: "BPG Banner SuperSquare Caps", sans-serif;
+color: rgba(78, 111, 174, 1);
+
+}
+
+.post-image {
+    float: left;
+    width: 447px;
+    margin-right: 20px;
+} 
+.post-image-centered {
+    float: none; 
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.post-image-centered img {
+    display: block;
+    width: 447px;
+    height: auto;
+}
+
+.post-text {
+    clear: both; 
+}
+
+
+
+.post-text {
+    
+    overflow: hidden; 
+}
+
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.fb img {
+    width: 50px;
+    height: 50px;
+}
+ 
+#line {
+
+width: 2px; 
+height: 50px;
+background-color: #5012D5; 
+display: inline-block;
+margin: 0 20px;
+}
+
+.yt {
+	weight: 71px;
+   height: 49px;
+}
+
+
+

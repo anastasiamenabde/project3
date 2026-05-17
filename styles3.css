@@ -1,0 +1,109 @@
+Header nav.container {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;        
+    gap: 130px;                 
+    padding: 30px 0;
+}
+
+.logo {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    color: rgba(48, 203, 194, 1);
+}
+
+.nav-links {
+    display: flex;
+    gap: 80px;               
+    list-style: none;  
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    font-family: 'FiraGO', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    color: rgba(141, 129, 255, 1); 
+    text-decoration: none;        
+    transition: 0.3s;
+}
+
+.nav-links a.active {
+    color: rgba(78, 111, 174, 1) !important; 
+}
+h2 {
+font-family: Helvetica Neue;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+leading-trim: NONE;
+color: rgba(78, 111, 174, 1);
+width: 474px;
+height: 34px;
+
+
+
+}
+.rectangle {
+width: 1660;
+height: 735;
+angle: 0 deg;
+opacity: 1;
+background: rgba(231, 231, 231, 1);
+
+
+}
+#contact_info {
+    font-weight:700;
+    font-size: 36px;
+    color: #4E6FAE;
+    margin: 0;
+}
+
+#grey {
+font-weight: 400;
+font-size: 20px;
+color: #7E8898;
+margin-top: 20px;
+display: block;
+}
+
+#black {
+color: #3F4145;
+}
+iframe {
+    width:944px;
+    height:549px;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+
+
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: 100px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}  
+
+.fb  img {
+    width: 50px;
+    height: 50px;
+}
+ 
+#social-sep-line {
+    width: 2px; 
+    height: 50px;
+    background-color: #5012D5; 
+}
+
+.yt {
+    width: 71px;
+    height: 49px;
+}
